@@ -1,0 +1,8 @@
+{
+  "name": "Remix MikroCloud — SaaS MikroTik Hotspot \u0026 VPN",
+  "description": "Plateforme SaaS de gestion multi-routeurs MikroTik (RouterOS v6 \u0026 v7) avec VPN Remote IP, Remote Winbox, Remote WebFig HTTPS, générateur de vouchers thermiques/A4 et architecture complète.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
